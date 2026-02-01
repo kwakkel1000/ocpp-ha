@@ -1,0 +1,17 @@
+{
+    "domain": "OCPP",
+    "name": "OCPP",
+    "codeowners": [
+        "@kwakkel1000"
+    ],
+    "config_flow": true,
+    "dependencies": [],
+    "documentation": "https://github.com/kwakkel1000/ocpp-ha",
+    "homekit": {},
+    "iot_class": "local_polling",
+    "requirements": [],
+    "single_config_entry": false,
+    "ssdp": [],
+    "version": "1.0.0",
+    "zeroconf": []
+}

@@ -1,0 +1,43 @@
+start:
+  fields:
+    connector_id:
+      required: false
+      example: 1
+      default: 1
+      selector:
+        number:
+          min: 1
+          max: 10
+          step: 1
+stop:
+  fields:
+    connector_id:
+      required: false
+      example: 1
+      default: 1
+      selector:
+        number:
+          min: 1
+          max: 10
+          step: 1
+set_current_limit:
+  fields:
+    connector_id:
+      required: false
+      example: 1
+      default: 1
+      selector:
+        number:
+          min: 1
+          max: 10
+          step: 1
+    current_limit:
+      required: false
+      example: 16
+      default: 6
+      selector:
+        number:
+          min: 6
+          max: 32
+          step: 1
+          unit_of_measurement: "A"

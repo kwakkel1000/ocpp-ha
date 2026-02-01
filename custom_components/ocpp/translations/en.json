@@ -1,0 +1,77 @@
+{
+    "config": {
+        "title": "OCPP Integration",
+        "abort": {
+            "already_configured": "Device is already configured",
+            "reconfigure_successful": "Reconfiguration successful"
+        },
+        "error": {
+            "cannot_connect": "Failed to connect",
+            "invalid_auth": "Invalid authentication",
+            "unknown": "Unexpected error"
+        },
+        "step": {
+            "user": {
+                "data": {
+                    "host": "Host",
+                    "charger_name": "ChargerName",
+                    "connectors": "Connectors"
+                }
+            },
+            "reconfigure": {
+                "data": {
+                    "host": "Host",
+                    "charger_name": "ChargerName",
+                    "connectors": "Connectors"
+                }
+            }
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "data": {
+                    "scan_interval": "Scan Interval (seconds)"
+                },
+                "description": "Amend your options.",
+                "title": "OCPP Integration Options"
+            }
+        }
+    },
+    "services": {
+        "start": {
+            "name": "Start charging",
+            "description": "Start charging on connector.",
+            "fields": {
+                "connector_id": {
+                    "name": "Connector ID",
+                    "description": "Connector id"
+                }
+            }
+        },
+        "stop": {
+            "name": "Stop charging",
+            "description": "Stop charging on connector.",
+            "fields": {
+                "connector_id": {
+                    "name": "Connector ID",
+                    "description": "Connector id"
+                }
+            }
+        },
+        "set_current_limit": {
+            "name": "Set Current limit",
+            "description": "Set the charging current limit on connector.",
+            "fields": {
+                "connector_id": {
+                    "name": "Connector ID",
+                    "description": "Connector id"
+                },
+                "current_limit": {
+                    "name": "Current Limit",
+                    "description": "current limit"
+                }
+            }
+        }
+    }
+}
